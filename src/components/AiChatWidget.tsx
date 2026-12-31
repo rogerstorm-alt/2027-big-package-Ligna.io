@@ -8,8 +8,8 @@ interface AiChatWidgetProps {
 }
 
 const STARTER_PROMPTS = [
-  'What is included for $497?',
-  'Is there a contract for $497/mo?',
+  'What is included in the $497 setup?',
+  'Compare Level 1, Level 2, and Level 3',
   'What happens after I review the site?',
 ];
 
@@ -18,7 +18,7 @@ export function AiChatWidget({ onLeadCaptured }: AiChatWidgetProps) {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       role: 'assistant',
-      text: 'Hi — ask anything about the $497 48-hour build, the 14 included systems, or the $497/mo no-contract plan.',
+      text: 'Hi — ask anything about the $497 48-hour setup, the 14 included systems, or our Level 1 ($447/mo), Level 2 ($797/mo), and Level 3 ($1,097/mo) plans.',
     },
   ]);
   const [input, setInput] = useState('');

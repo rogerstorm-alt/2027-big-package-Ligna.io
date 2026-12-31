@@ -85,22 +85,13 @@ export function InteractivePreview() {
   const activeReview = SAMPLE_REVIEWS[selectedReviewIdx];
 
   return (
-    <section id="preview" className="py-16 lg:py-24 bg-[#0F1318] border-b border-[#262E3B]">
-      <div className="max-w-[1200px] mx-auto px-6">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
-          <div className="max-w-2xl">
-            <p className="text-sm font-medium text-[#9CA3AF] mb-2">
-              Interactive example previews
-            </p>
-            <h2 className="font-display text-[clamp(1.75rem,3vw,2.5rem)] font-bold tracking-tight text-[#F9FAFB]">
-              See how the finished system actually works.
-            </h2>
-          </div>
-
+    <section className="py-12 lg:py-16 bg-[#0F1318]">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-6">
+        <div className="mb-8">
           <div
             role="tablist"
             aria-label="Interactive deliverable previews"
-            className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#141920] border border-[#262E3B] rounded-md self-start lg:self-auto"
+            className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#141920] border border-[#262E3B] rounded-md"
           >
             {PREVIEW_TABS.map((tab) => {
               const active = activeTab === tab.id;
@@ -111,7 +102,7 @@ export function InteractivePreview() {
                   role="tab"
                   aria-selected={active}
                   onClick={() => setActiveTab(tab.id)}
-                  className={`px-3 py-1.5 text-xs font-medium rounded-sm transition-colors whitespace-nowrap shrink-0 ${
+                  className={`min-h-[38px] px-3 py-1.5 text-xs font-medium rounded-sm transition-colors whitespace-nowrap shrink-0 ${
                     active
                       ? 'bg-[#2563EB] text-white'
                       : 'text-[#9CA3AF] hover:text-[#F3F4F6]'
@@ -124,7 +115,7 @@ export function InteractivePreview() {
           </div>
         </div>
 
-        <div className="border border-[#262E3B] rounded-lg bg-[#0B0D10] p-6 lg:p-8">
+        <div className="border border-[#262E3B] rounded-lg bg-[#0B0D10] p-5 sm:p-6 lg:p-8">
           {activeTab === 'missed-call' && (
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
               <div className="lg:col-span-5 flex flex-col justify-between gap-6">

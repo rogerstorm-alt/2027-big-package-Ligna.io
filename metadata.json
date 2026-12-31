@@ -1,6 +1,6 @@
 {
   "name": "Build48",
-  "description": "One complete package for local businesses: custom website, 14 automated systems, 34 launch blog posts, 30 days of social posts, Engagement Pixel, App Studio app, and ongoing monthly growth. $497 setup, $497/mo, no contract.",
+  "description": "Custom local business website, 14 automated systems, 34 launch blog posts, 30 days of social posts, Engagement Pixel, and App Studio app. $497 one-time setup, plans from $447/mo.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

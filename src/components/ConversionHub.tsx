@@ -6,7 +6,15 @@ import type { CrmRecord, PipelineStage } from '../types';
 interface ConversionHubProps {
   refreshSignal: number;
   onRecordCreated: () => void;
+  initialTab?: 'quote' | 'book';
+  selectedPlan?: string;
 }
+
+const PLAN_LABELS: Record<string, string> = {
+  'level-1': 'Level 1 — Lead Capture & Reputation Engine ($447/mo)',
+  'level-2': 'Level 2 — Revenue & Reactivation System ($797/mo)',
+  'level-3': 'Level 3 — All-In-One Omnipresence ($1,097/mo)',
+};
 
 type HubTab = 'quote' | 'book';
 
@@ -44,9 +52,18 @@ function getUpcomingDates(): string[] {
   return dates;
 }
 
-export function ConversionHub({ refreshSignal, onRecordCreated }: ConversionHubProps) {
-  const [tab, setTab] = useState<HubTab>('quote');
+export function ConversionHub({
+  refreshSignal,
+  onRecordCreated,
+  initialTab = 'quote',
+  selectedPlan = '',
+}: ConversionHubProps) {
+  const [tab, setTab] = useState<HubTab>(initialTab);
   const [upcomingDates] = useState<string[]>(() => getUpcomingDates());
+
+  useEffect(() => {
+    setTab(initialTab);
+  }, [initialTab]);
 
   // Quote form state
   const [name, setName] = useState('');
@@ -55,8 +72,16 @@ export function ConversionHub({ refreshSignal, onRecordCreated }: ConversionHubP
   const [phone, setPhone] = useState('');
   const [industry, setIndustry] = useState('Home Services');
   const [website, setWebsite] = useState('');
-  const [message, setMessage] = useState('');
+  const [message, setMessage] = useState(() =>
+    selectedPlan && PLAN_LABELS[selectedPlan] ? `Interested in: ${PLAN_LABELS[selectedPlan]}` : ''
+  );
   const [appointmentDate, setAppointmentDate] = useState(upcomingDates[0] || '');
+
+  useEffect(() => {
+    if (selectedPlan && PLAN_LABELS[selectedPlan]) {
+      setMessage(`Interested in: ${PLAN_LABELS[selectedPlan]}`);
+    }
+  }, [selectedPlan]);
   const [appointmentTime, setAppointmentTime] = useState(TIME_SLOTS[1]);
 
   const [submitting, setSubmitting] = useState(false);
@@ -175,18 +200,12 @@ export function ConversionHub({ refreshSignal, onRecordCreated }: ConversionHubP
   };
 
   return (
-    <section id="get-started" className="py-16 lg:py-24">
-      <div className="max-w-[1200px] mx-auto px-6">
+    <section className="py-12 lg:py-16 bg-[#0F1318]">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div className="lg:col-span-5">
-            <p className="text-sm font-medium text-[#9CA3AF] mb-3">
-              Start your build
-            </p>
-            <h2 className="font-display text-[clamp(1.75rem,3vw,2.5rem)] font-bold tracking-tight text-[#F9FAFB]">
-              Request your 48-hour build or book a walkthrough.
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#9CA3AF]">
-              Everything in this page — quote requests, appointment booking, instant alerts, automated reminders, and the CRM pipeline below — runs on the exact same system we build for your business.
+            <p className="text-base leading-relaxed text-[#CBD5E1]">
+              Everything on this site — quote requests, appointment booking, email delivery to rogerstorm@aibystorm.com, and the CRM pipeline below — runs on the exact same system we build for your business.
             </p>
 
             <div className="mt-8 pt-6 border-t border-[#262E3B] space-y-3 text-sm text-[#CBD5E1]">
@@ -194,14 +213,17 @@ export function ConversionHub({ refreshSignal, onRecordCreated }: ConversionHubP
                 <span>One-time setup (live in 48 hours)</span>
                 <span className="font-mono font-medium tabular-nums text-[#F9FAFB]">$497</span>
               </p>
-              <p className="flex justify-between">
-                <span>Monthly growth &amp; unlimited changes</span>
-                <span className="font-mono font-medium tabular-nums text-[#F9FAFB]">$497/mo</span>
-              </p>
-              <p className="flex justify-between">
-                <span>Contract length</span>
-                <span className="font-medium text-[#F9FAFB]">None (month-to-month)</span>
-              </p>
+              {selectedPlan && PLAN_LABELS[selectedPlan] ? (
+                <p className="flex justify-between gap-4">
+                  <span>Selected plan</span>
+                  <span className="font-medium text-right text-[#60A5FA]">{PLAN_LABELS[selectedPlan]}</span>
+                </p>
+              ) : (
+                <p className="flex justify-between">
+                  <span>Monthly plans</span>
+                  <span className="font-mono font-medium tabular-nums text-[#F9FAFB]">From $447/mo</span>
+                </p>
+              )}
             </div>
 
             <div className="mt-8 flex items-center gap-4 pt-6 border-t border-[#262E3B]">
