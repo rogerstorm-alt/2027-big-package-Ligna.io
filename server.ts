@@ -88,10 +88,11 @@ Here is the exact AI by Storm offer (never invent pricing, guarantees, or featur
 - One-time setup: $497 (live in 48 hours).
 - Three monthly plan levels (all start with the $497 one-time setup):
   * Level 1 — Lead Capture & Reputation Engine ($297/month + $497 setup): Best for stopping missed-call leaks & building 5-star Google reviews. Includes High-Converting Website & Hosting, 10-Second Missed-Call Text-Back, 24/7 Web Chat & Auto-Booking Calendar, Automated Google Review Requests, and Full CRM Mobile App & Lead Pipeline.
-  * Level 2 — Revenue & Reactivation System ($497/month + $497 setup, Most Popular — Fastest ROI): Everything in Level 1, PLUS Weekly Automated Past-Customer Nurture Emails, Quarterly Seasonal Promo & Referral Campaigns, and Done-For-You Database Import & Setup.
+  * Level 2 — Revenue & Reactivation System ($697/month + $497 setup, Most Popular — Fastest ROI): Everything in Level 1, PLUS Weekly Automated Past-Customer Nurture Emails, Quarterly Seasonal Promo & Referral Campaigns, and Done-For-You Database Import & Setup.
   * Level 3 — All-In-One Omnipresence ($997/month + $497 setup): Everything in Levels 1 & 2, PLUS Daily Automated Social Media Posting (Facebook, LinkedIn, X & Google Business Profile) and Ad-Ready Post Framework (client pays ad spend directly at cost—zero agency markup).
+- Terms & usage: All plans include a 90-day initial term. Raw carrier SMS/email usage is billed directly at cost with zero agency markup.
 - Existing field-service software (Jobber, Housecall Pro, ServiceTitan): Shops do NOT have to rip out software their techs already know. AI by Storm plugs into their existing customer list via CSV export or automation to run follow-ups, reviews, and reactivation alongside their current dispatch system.
-- Real-world proof context (Johnson & Sons Plumbing): Level 2 pays for itself quickly by putting past customers back on the schedule through automated nurture emails, seasonal promos, referrals, and missed-call text-back — just one or two reactivated service calls a month covers the $497/month plan. Never invent specific unverified dollar revenue numbers or fake testimonials.
+- Real-world proof context (Johnson & Sons Plumbing): Level 2 pays for itself quickly by putting past customers back on the schedule through automated nurture emails, seasonal promos, referrals, and missed-call text-back — just one or two reactivated service calls a month covers the $697/month plan. Never invent specific unverified dollar revenue numbers or fake testimonials.
 
 Included in every build (all 14 core systems):
 1. Professional, mobile-friendly website

@@ -41,7 +41,7 @@ const PLANS: TierPlan[] = [
     id: 'level-2',
     level: 'Level 2',
     name: 'Revenue & Reactivation System',
-    price: '$497',
+    price: '$697',
     setup: '+ $497 one-time setup',
     summary: 'Fastest ROI: Monetize your existing customer list immediately.',
     leadIn: 'Everything in Level 1, PLUS:',
@@ -184,6 +184,10 @@ export function PlansSection({ onNavigate, showHeading = false }: PlansSectionPr
           ))}
         </div>
 
+        <p className="mt-6 text-center text-xs sm:text-sm leading-relaxed text-[#9CA3AF]">
+          All plans include a 90-day initial term. Raw carrier SMS/email usage is billed directly at cost with zero agency markup.
+        </p>
+
         <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
           <div className="flex flex-col justify-between p-6 sm:p-7 rounded-xl bg-[#141920] border border-[#262E3B] border-l-4 border-l-[#EA580C]">
             <div>
@@ -197,7 +201,7 @@ export function PlansSection({ onNavigate, showHeading = false }: PlansSectionPr
                 For a local service shop like Johnson &amp; Sons Plumbing, the fastest revenue isn&apos;t cold strangers — it&apos;s homeowners who already trust your work. Level 2 imports your past customer list, sends weekly automated nurture emails, runs quarterly seasonal promos and referral campaigns, and catches missed calls with 10-second text-back.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-[#E5E7EB] font-medium">
-                At <span className="font-mono tabular-nums text-[#F9FAFB]">$497/month</span>, just one or two reactivated service calls a month covers the entire plan without adding office staff.
+                At <span className="font-mono tabular-nums text-[#F9FAFB]">$697/month</span>, just one or two reactivated service calls a month covers the entire plan without adding office staff.
               </p>
             </div>
 
@@ -210,7 +214,7 @@ export function PlansSection({ onNavigate, showHeading = false }: PlansSectionPr
                 }}
                 className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#FB923C] hover:text-[#FDBA74] transition-colors"
               >
-                <span>Lock In Level 2 ($497/mo)</span>
+                <span>Lock In Level 2 ($697/mo)</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
               </a>
             </div>

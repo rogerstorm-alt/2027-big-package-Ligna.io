@@ -12,7 +12,7 @@ interface ConversionHubProps {
 
 const PLAN_LABELS: Record<string, string> = {
   'level-1': 'Level 1 — Lead Capture & Reputation Engine ($297/mo)',
-  'level-2': 'Level 2 — Revenue & Reactivation System ($497/mo)',
+  'level-2': 'Level 2 — Revenue & Reactivation System ($697/mo)',
   'level-3': 'Level 3 — All-In-One Omnipresence ($997/mo)',
 };
 
@@ -224,6 +224,9 @@ export function ConversionHub({
                   <span className="font-mono font-medium tabular-nums text-[#F9FAFB]">From $297/mo</span>
                 </p>
               )}
+              <p className="pt-2 text-xs leading-relaxed text-[#9CA3AF]">
+                All plans include a 90-day initial term. Raw carrier SMS/email usage is billed directly at cost with zero agency markup.
+              </p>
             </div>
 
             <div className="mt-8 flex items-center gap-4 pt-6 border-t border-[#262E3B]">

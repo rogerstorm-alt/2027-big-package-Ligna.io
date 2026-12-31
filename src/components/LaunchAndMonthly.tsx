@@ -165,7 +165,10 @@ export function MonthlySection({ onStartClick }: SectionProps) {
                 <span className="font-mono tabular-nums">$297</span>/month
               </p>
               <p className="text-sm text-[#9CA3AF] mt-0.5">
-                Compare Level 1 ($297/mo), Level 2 ($497/mo), and Level 3 ($997/mo). Ad spend is billed directly at cost.
+                Compare Level 1 ($297/mo), Level 2 ($697/mo), and Level 3 ($997/mo). Ad spend is billed directly at cost.
+              </p>
+              <p className="text-xs text-[#9CA3AF] mt-1.5">
+                All plans include a 90-day initial term. Raw carrier SMS/email usage is billed directly at cost with zero agency markup.
               </p>
             </div>
             <button
