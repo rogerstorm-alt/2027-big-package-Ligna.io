@@ -20,8 +20,9 @@ export function Hero({ onStartClick, onDemoClick, onPlansClick }: HeroProps) {
               $497 one-time setup · Live in 48 hours · 3 clear plans
             </p>
 
-            <h1 className="font-display text-[clamp(2rem,4vw,3.35rem)] font-bold leading-[1.08] tracking-tight text-[#F9FAFB] max-w-xl">
-              Become the Undisputed First Choice in Your Local Market. Live in 48 hours!
+            <h1 className="font-display text-[clamp(1.95rem,4vw,3.35rem)] font-bold leading-[1.15] sm:leading-[1.1] tracking-tight text-[#F9FAFB] max-w-xl break-words">
+              Become the Undisputed First Choice in Your Local Market.{' '}
+              <span className="block mt-2 text-[#60A5FA]">Live in 48 hours!</span>
             </h1>
 
             <p className="mt-4 sm:mt-5 text-base leading-relaxed text-[#CBD5E1] max-w-xl">
@@ -76,7 +77,7 @@ export function Hero({ onStartClick, onDemoClick, onPlansClick }: HeroProps) {
           </div>
         </div>
 
-        <div className="mt-10 pt-8 border-t border-[#262E3B] grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+        <div className="mt-10 pt-8 border-t border-[#262E3B] grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-7 sm:gap-8">
           <div>
             <p className="font-mono text-2xl sm:text-3xl font-medium tabular-nums text-[#F9FAFB]">
               $497

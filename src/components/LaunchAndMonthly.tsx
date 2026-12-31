@@ -103,7 +103,7 @@ export function MonthlySection({ onStartClick }: SectionProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-10 items-center">
           <div className="lg:col-span-7">
             <p className="text-sm font-medium text-[#60A5FA] mb-3 font-mono tabular-nums">
-              Monthly plans from $447/mo · Level 1, 2 &amp; 3
+              Monthly plans from $297/mo · Level 1, 2 &amp; 3
             </p>
             <p className="text-base leading-relaxed text-[#CBD5E1] max-w-2xl">
               Keep growing without hiring an agency team or signing a 12-month retainer. Everything below happens every single month for one flat rate, and you can cancel anytime.
@@ -162,10 +162,10 @@ export function MonthlySection({ onStartClick }: SectionProps) {
             <div>
               <p className="font-display text-base font-semibold text-[#F9FAFB]">
                 <span className="font-mono tabular-nums">$497</span> one-time setup · Plans from{' '}
-                <span className="font-mono tabular-nums">$447</span>/month
+                <span className="font-mono tabular-nums">$297</span>/month
               </p>
               <p className="text-sm text-[#9CA3AF] mt-0.5">
-                Compare Level 1 ($447/mo), Level 2 ($797/mo), and Level 3 ($1,097/mo). Ad spend is billed directly at cost.
+                Compare Level 1 ($297/mo), Level 2 ($497/mo), and Level 3 ($997/mo). Ad spend is billed directly at cost.
               </p>
             </div>
             <button

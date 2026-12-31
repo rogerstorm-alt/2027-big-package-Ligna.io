@@ -21,7 +21,7 @@ export const ROUTE_META: Record<RoutePath, RouteMeta> = {
   '/': {
     title: 'AI by Storm – Become First Choice Locally in 48 Hours',
     description:
-      'Custom local business website, 14 automated lead systems, 34 launch blog posts, and monthly plans. $497 one-time setup, live in 48 hours.',
+      'Custom local business website, 14 automated lead systems, and 34 launch blog posts. $497 one-time setup, live in 48 hours. Plans from $297/mo (Level 1 $297, Level 2 $497, Level 3 $997).',
   },
   '/included': {
     title: 'What’s Included – 14 Core Systems | AI by Storm',
@@ -41,7 +41,7 @@ export const ROUTE_META: Record<RoutePath, RouteMeta> = {
   '/plans': {
     title: 'Plans & Pricing – Pick the Level That Fits Your Shop | AI by Storm',
     description:
-      'Compare AI by Storm plans: Level 1 ($447/mo), Level 2 ($797/mo, most popular), and Level 3 ($1,097/mo). Each starts with a $497 one-time setup.',
+      'Compare AI by Storm plans: Level 1 ($297/mo), Level 2 ($497/mo, most popular), and Level 3 ($997/mo). Each starts with a $497 one-time setup.',
   },
   '/demo': {
     title: 'Live Interactive Demos | AI by Storm',
@@ -57,6 +57,9 @@ export const ROUTE_META: Record<RoutePath, RouteMeta> = {
 
 export function normalizeRoute(pathname: string): RoutePath {
   const cleaned = pathname.replace(/\/+$/, '') || '/';
+  if (cleaned === '/pricing') {
+    return '/plans';
+  }
   if (ROUTE_PATHS.includes(cleaned as RoutePath)) {
     return cleaned as RoutePath;
   }

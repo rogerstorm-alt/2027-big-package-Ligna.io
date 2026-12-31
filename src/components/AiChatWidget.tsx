@@ -18,7 +18,7 @@ export function AiChatWidget({ onLeadCaptured }: AiChatWidgetProps) {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       role: 'assistant',
-      text: 'Hi — ask anything about the $497 48-hour setup, the 14 included systems, or our Level 1 ($447/mo), Level 2 ($797/mo), and Level 3 ($1,097/mo) plans.',
+      text: 'Hi — ask anything about the $497 48-hour setup, the 14 included systems, or our Level 1 ($297/mo), Level 2 ($497/mo), and Level 3 ($997/mo) plans.',
     },
   ]);
   const [input, setInput] = useState('');

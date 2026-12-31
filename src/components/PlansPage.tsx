@@ -1,8 +1,9 @@
-import { Check } from 'lucide-react';
+import { ArrowRight, Check } from 'lucide-react';
 import type { RoutePath } from '../lib/seo';
 
-interface PlansPageProps {
+interface PlansSectionProps {
   onNavigate: (path: RoutePath, search?: string) => void;
+  showHeading?: boolean;
 }
 
 interface TierPlan {
@@ -24,7 +25,7 @@ const PLANS: TierPlan[] = [
     id: 'level-1',
     level: 'Level 1',
     name: 'Lead Capture & Reputation Engine',
-    price: '$447',
+    price: '$297',
     setup: '+ $497 one-time setup',
     summary: 'Best for stopping missed-call leaks & building 5-star Google reviews.',
     features: [
@@ -40,7 +41,7 @@ const PLANS: TierPlan[] = [
     id: 'level-2',
     level: 'Level 2',
     name: 'Revenue & Reactivation System',
-    price: '$797',
+    price: '$497',
     setup: '+ $497 one-time setup',
     summary: 'Fastest ROI: Monetize your existing customer list immediately.',
     leadIn: 'Everything in Level 1, PLUS:',
@@ -57,7 +58,7 @@ const PLANS: TierPlan[] = [
     id: 'level-3',
     level: 'Level 3',
     name: 'All-In-One Omnipresence',
-    price: '$1,097',
+    price: '$997',
     setup: '+ $497 one-time setup',
     summary: 'Dominate local visibility 365 days a year without hiring office staff.',
     leadIn: 'Everything in Levels 1 & 2, PLUS:',
@@ -69,10 +70,33 @@ const PLANS: TierPlan[] = [
   },
 ];
 
-export function PlansPage({ onNavigate }: PlansPageProps) {
+const FIELD_SOFTWARE_POINTS = [
+  'Keep dispatching and invoicing inside Jobber, Housecall Pro, or ServiceTitan.',
+  'Plug in your existing customer list via a quick CSV export or automation.',
+  'Capture missed calls, web chat, and quote requests automatically in one place.',
+];
+
+export function PlansSection({ onNavigate, showHeading = false }: PlansSectionProps) {
   return (
-    <section className="py-12 lg:py-16 bg-[#0F1318]">
+    <section
+      id="pricing"
+      className="py-12 lg:py-16 bg-[#0F1318] border-b border-[#262E3B]"
+    >
       <div className="max-w-[1200px] mx-auto px-5 sm:px-6">
+        {showHeading && (
+          <div className="max-w-2xl mb-10">
+            <p className="font-mono text-xs tabular-nums text-[#60A5FA]">
+              $497 one-time setup · Live in 48 hours
+            </p>
+            <h2 className="mt-2 font-display text-[clamp(1.65rem,3vw,2.35rem)] font-bold tracking-tight text-[#F9FAFB]">
+              Pick the level that fits your shop
+            </h2>
+            <p className="mt-2.5 text-base leading-relaxed text-[#9CA3AF]">
+              Every plan begins with the same flat $497 one-time setup so your custom website and automated lead systems go live fast.
+            </p>
+          </div>
+        )}
+
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-7 items-stretch">
           {PLANS.map((plan) => (
             <article
@@ -94,9 +118,9 @@ export function PlansPage({ onNavigate }: PlansPageProps) {
                   <p className="text-xs font-medium text-[#9CA3AF]">
                     {plan.level}
                   </p>
-                  <h2 className="mt-1.5 font-display text-2xl font-bold leading-snug text-[#F9FAFB]">
+                  <h3 className="mt-1.5 font-display text-2xl font-bold leading-snug text-[#F9FAFB]">
                     {plan.name}
-                  </h2>
+                  </h3>
 
                   <div className="mt-5">
                     <div className="flex items-baseline gap-1.5">
@@ -159,7 +183,85 @@ export function PlansPage({ onNavigate }: PlansPageProps) {
             </article>
           ))}
         </div>
+
+        <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+          <div className="flex flex-col justify-between p-6 sm:p-7 rounded-xl bg-[#141920] border border-[#262E3B] border-l-4 border-l-[#EA580C]">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-wider text-[#FB923C]">
+                Real-World Proof · Johnson &amp; Sons Plumbing
+              </p>
+              <h3 className="mt-2 font-display text-xl sm:text-2xl font-bold leading-snug text-[#F9FAFB]">
+                Why Level 2 pays for itself from your existing customer list
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#CBD5E1]">
+                For a local service shop like Johnson &amp; Sons Plumbing, the fastest revenue isn&apos;t cold strangers — it&apos;s homeowners who already trust your work. Level 2 imports your past customer list, sends weekly automated nurture emails, runs quarterly seasonal promos and referral campaigns, and catches missed calls with 10-second text-back.
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-[#E5E7EB] font-medium">
+                At <span className="font-mono tabular-nums text-[#F9FAFB]">$497/month</span>, just one or two reactivated service calls a month covers the entire plan without adding office staff.
+              </p>
+            </div>
+
+            <div className="mt-6">
+              <a
+                href="/start?plan=level-2"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate('/start', '?plan=level-2');
+                }}
+                className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#FB923C] hover:text-[#FDBA74] transition-colors"
+              >
+                <span>Lock In Level 2 ($497/mo)</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+
+          <div className="flex flex-col justify-between p-6 sm:p-7 rounded-xl bg-[#141920] border border-[#262E3B] border-l-4 border-l-[#2563EB]">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-wider text-[#60A5FA]">
+                No Rip-and-Replace Required
+              </p>
+              <h3 className="mt-2 font-display text-xl sm:text-2xl font-bold leading-snug text-[#F9FAFB]">
+                Using Jobber or Housecall Pro?
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#CBD5E1]">
+                We don&apos;t force you to replace field-service software your techs already know. AI by Storm plugs into your existing customer list via CSV export or automation to run follow-ups, reviews, and lead capture alongside your current setup.
+              </p>
+              <ul className="mt-4 space-y-2.5">
+                {FIELD_SOFTWARE_POINTS.map((point) => (
+                  <li key={point} className="flex items-start gap-2.5 text-sm leading-snug text-[#E5E7EB]">
+                    <span
+                      className="mt-0.5 inline-flex items-center justify-center w-4 h-4 rounded-full bg-[#15803D] text-white shrink-0"
+                      aria-hidden="true"
+                    >
+                      <Check className="w-2.5 h-2.5 stroke-[3]" />
+                    </span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mt-6">
+              <a
+                href="/start?tab=book"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate('/start', '?tab=book');
+                }}
+                className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#60A5FA] hover:text-[#93C5FD] transition-colors"
+              >
+                <span>See how it connects to your shop</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
+}
+
+export function PlansPage({ onNavigate }: { onNavigate: (path: RoutePath, search?: string) => void }) {
+  return <PlansSection onNavigate={onNavigate} />;
 }

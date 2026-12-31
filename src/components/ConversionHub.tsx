@@ -11,9 +11,9 @@ interface ConversionHubProps {
 }
 
 const PLAN_LABELS: Record<string, string> = {
-  'level-1': 'Level 1 — Lead Capture & Reputation Engine ($447/mo)',
-  'level-2': 'Level 2 — Revenue & Reactivation System ($797/mo)',
-  'level-3': 'Level 3 — All-In-One Omnipresence ($1,097/mo)',
+  'level-1': 'Level 1 — Lead Capture & Reputation Engine ($297/mo)',
+  'level-2': 'Level 2 — Revenue & Reactivation System ($497/mo)',
+  'level-3': 'Level 3 — All-In-One Omnipresence ($997/mo)',
 };
 
 type HubTab = 'quote' | 'book';
@@ -221,7 +221,7 @@ export function ConversionHub({
               ) : (
                 <p className="flex justify-between">
                   <span>Monthly plans</span>
-                  <span className="font-mono font-medium tabular-nums text-[#F9FAFB]">From $447/mo</span>
+                  <span className="font-mono font-medium tabular-nums text-[#F9FAFB]">From $297/mo</span>
                 </p>
               )}
             </div>

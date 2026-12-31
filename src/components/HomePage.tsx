@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { Hero } from './Hero';
+import { PlansSection } from './PlansPage';
 import { IMAGES } from '../data/offer';
 import type { RoutePath } from '../lib/seo';
 
@@ -32,7 +33,7 @@ const OVERVIEW_CARDS: Array<{
   },
   {
     path: '/monthly',
-    kicker: 'Plans from $447/mo',
+    kicker: 'Plans from $297/mo',
     title: 'Monthly growth & unlimited edits',
     description:
       'Google and Facebook ads managed, 30 new blog posts, 30 social posts, 30 Google posts, profile fixes, review replies, 100 backlink outreaches, AI-answer fixes, and plain-English reporting.',
@@ -101,7 +102,9 @@ export function HomePage({ onNavigate }: HomePageProps) {
         </div>
       </section>
 
-      <section className="py-14 lg:py-20 bg-[#0F1318]">
+      <PlansSection onNavigate={onNavigate} showHeading />
+
+      <section className="py-14 lg:py-20 bg-[#0B0D10]">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 p-6 sm:p-8 rounded-lg bg-[#141920] border border-[#262E3B]">
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5 max-w-2xl">

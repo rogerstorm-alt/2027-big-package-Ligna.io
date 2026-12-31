@@ -61,7 +61,13 @@ export function Footer({ onNavigate }: FooterProps) {
         </nav>
 
         <p className="text-xs text-[#8B95A5]">
-          &copy; {new Date().getFullYear()} AI by Storm
+          &copy; {new Date().getFullYear()} AI by Storm ·{' '}
+          <a
+            href="https://aibystormgroup.com"
+            className="text-[#CBD5E1] hover:text-[#60A5FA] transition-colors underline underline-offset-4"
+          >
+            aibystormgroup.com
+          </a>
         </p>
       </div>
     </footer>
