@@ -12,7 +12,7 @@ interface ConversionHubProps {
 
 const PLAN_LABELS: Record<string, string> = {
   'level-1': 'Level 1 — Lead Capture & Reputation Engine ($297/mo)',
-  'level-2': 'Level 2 — Revenue & Reactivation System ($697/mo)',
+  'level-2': 'Level 2 — Revenue & Reactivation System ($797/mo)',
   'level-3': 'Level 3 — All-In-One Omnipresence ($997/mo)',
 };
 
