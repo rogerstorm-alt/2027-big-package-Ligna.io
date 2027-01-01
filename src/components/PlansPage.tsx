@@ -49,6 +49,7 @@ const PLANS: TierPlan[] = [
       'Weekly Automated Past-Customer Nurture Emails',
       'Quarterly Seasonal Promo & Referral Campaigns',
       'Done-For-You Database Import & Setup',
+      'Native Field Services (dispatch, territories, mobile checklists & invoicing)',
     ],
     cta: 'Lock In Level 2',
     featured: true,
@@ -65,6 +66,7 @@ const PLANS: TierPlan[] = [
     features: [
       'Daily Automated Social Media Posting (Facebook, LinkedIn, X & Google Business Profile)',
       'Ad-Ready Post Framework (Client pays ad spend directly at cost—zero agency markup)',
+      'Multi-crew routing, custom project/build pipelines & priority migration',
     ],
     cta: 'Get Started with Level 3',
   },
